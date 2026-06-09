@@ -15,6 +15,7 @@ include('connectionDB.php');
     <h1>All Donation Camps</h1>
     <?php
     $res = mysqli_query($conn, "SELECT * FROM camps ORDER BY date DESC");
+    // loop name is group
     if ($res && mysqli_num_rows($res) > 0) {
         echo "<div class='camp-list all-camps'>";
         while ($r = mysqli_fetch_assoc($res)) {
