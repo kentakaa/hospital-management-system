@@ -528,8 +528,7 @@ transform: translateY(-7px);
             <div class="about-text-content">
                 <h3 class="section-heading mb-4">About Us</h3>
                 <p class="section-paragraph mb-4">
-                    Our hospital is dedicated to providing exceptional healthcare services with a patient-first approach.
-                    With state-of-the-art facilities and experienced doctors, we ensure the best treatment for every patient. Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa unde libero incidunt modi delectus sit quas praesentium doloremque assumenda repellat officia, illo odio, porro id dolores esse ducimus dolorum quidem. Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio quas, illum corrupti error a reiciendis ipsam neque porro, cupiditate at excepturi laborum incidunt? Incidunt ex reiciendis maiores quas omnis labore debitis quidem vel magnam quasi sapiente autem suscipit commodi qui totam, eligendi doloremque quam dicta eius. Repellendus distinctio recusandae quos, explicabo temporibus sint accusamus fugiat aut debitis accusantium alias voluptates, rem cum eveniet facere nam, perspiciatis quas quidem sequi. Magni laboriosam maxime modi libero sit nam excepturi odit, facilis cum totam voluptas officiis sunt in possimus. Corporis, natus velit.
+                    PC Hospital is a full-service healthcare system offering online appointment booking, doctor schedule management, and secure patient records. Our blood bank coordinates regular blood donation camps across the city to maintain a reliable supply for all blood types. We are committed to quality, compassionate care for every patient.
                 </p>
             </div>
             <div class="about-image-placeholder">
@@ -545,13 +544,12 @@ transform: translateY(-7px);
         <div class="container chari">
             <div class="chairman-text-wrapper">
                 <h4>From Chairman</h4>
-                <p id="chp">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga voluptates quaerat aliquid sit laudantium itaque tempora reiciendis sed illum impedit sunt animi, asperiores, perferendis recusandae natus libero soluta. Porro asperiores neque omnis nemo ab incidunt iste necessitatibus sapiente.
-                </p>
+                <p id="chp">At PC Hospital, our mission is to deliver accessible, high-quality healthcare to every patient. We are proud to support our community through expert medical care and regular blood donation camps.</p>
             </div>
 
             <div class="chairman">
-                <img src="assests/chairman.jpg" alt="Chairman's Photo" style="max-width: 100%;">
-                <p class="bhn">!??</p>
+                <img src="assests/chairman.png" alt="Chairman's Photo" style="max-width: 100%;">
+                <p class="bhn">Dr. A. Khan, Chairman</p>
             </div>
         </div>
     </section>
@@ -568,7 +566,8 @@ transform: translateY(-7px);
                     <div class="card-content-padding">
                         <h4 class="news-title">The Importance of Regular Blood Donations</h4>
                         <p class="news-text">Regular blood donations save lives and help maintain a healthy blood supply for hospitals worldwide.</p>
-                        <a href="#" class="news-link">Read More →</a>
+                        <p class="news-text" style="font-size: 13px; color: #999; margin-bottom: 0;">Jan 15, 2026</p>
+                        <a href="camps_list.php" class="news-link">Read More →</a>
                     </div>
                 </div>
                 
@@ -577,7 +576,8 @@ transform: translateY(-7px);
                     <div class="card-content-padding">
                         <h4 class="news-title">Advanced Healthcare Technology</h4>
                         <p class="news-text">Our hospital features cutting-edge medical equipment and technology for better patient outcomes.</p>
-                        <a href="#" class="news-link">Read More →</a>
+                        <p class="news-text" style="font-size: 13px; color: #999; margin-bottom: 0;">Jan 10, 2026</p>
+                        <a href="blood_request.php" class="news-link">Read More →</a>
                     </div>
                 </div>
                 
@@ -586,7 +586,8 @@ transform: translateY(-7px);
                     <div class="card-content-padding">
                         <h4 class="news-title">Healthy Living Tips for You</h4>
                         <p class="news-text">Simple and effective ways to maintain good health and prevent common diseases.</p>
-                        <a href="#" class="news-link">Read More →</a>
+                        <p class="news-text" style="font-size: 13px; color: #999; margin-bottom: 0;">Jan 05, 2026</p>
+                        <a href="donor.php" class="news-link">Read More →</a>
                     </div>
                 </div>
                 
@@ -654,10 +655,10 @@ transform: translateY(-7px);
                 </div>
                 
                 <div class="testimonial-card">
-                    <div class="testimonial-rating">⭐</div>
-                    <p class="testimonial-quote">"I have serious issue in my stomach thanxxx for doctor Flex ."</p>
-                    <h5 class="testimonial-author">sabun chor</h5>
-                    <p class="testimonial-subtext">Patient, 1969</p>
+                    <div class="testimonial-rating">⭐⭐⭐⭐</div>
+                    <p class="testimonial-quote">"The appointment booking was smooth and the doctor was very attentive. I felt well taken care of."</p>
+                    <h5 class="testimonial-author">Priya Sharma</h5>
+                    <p class="testimonial-subtext">Patient, 2026</p>
                 </div>
 
                 <div class="testimonial-card">
@@ -682,6 +683,22 @@ transform: translateY(-7px);
         </div>
     </section>
     
+    <!-- Demo Login Note -->
+    <section class="section-padding" style="background: #fff3cd;">
+        <div class="container text-center">
+            <h3 class="section-heading mb-6" style="color: #856404;">Demo Login</h3>
+            <p class="section-paragraph mb-4" style="color: #856404;">Try the system with these demo accounts (password: <strong>demo1234</strong>):</p>
+            <div style="color: #856404; margin: 6px 0; font-size: 15px;">
+                <a href="blood_login.php" style="color: #1d4ed8; text-decoration: underline;">Admin</a>&nbsp;&nbsp;|&nbsp;&nbsp;admin@demo.com&nbsp;&nbsp;|&nbsp;&nbsp;demo1234
+            </div>
+          
+            <div style="color: #856404; margin: 6px 0; font-size: 15px;">
+                <a href="patient_login.php" style="color: #1d4ed8; text-decoration: underline;">Patient</a>&nbsp;&nbsp;|&nbsp;&nbsp;patient@demo.com&nbsp;&nbsp;|&nbsp;&nbsp;demo1234
+            </div>
+            <p class="section-paragraph mb-4" style="color: #856404; font-size: 13px; margin-top: 10px;">Demo accounts for exploring the system.</p>
+        </div>
+    </section>
+
     <!-- Footer -->
     <footer class="footer-base">
         <div id="contact">
@@ -689,13 +706,13 @@ transform: translateY(-7px);
             <div class="text-center"> 
                 
                 <h3 class="section-heading mb-6 contact" style="color: white;">Contact Us</h3>
-                <p class="section-paragraph mb-4" style="color: white; opacity: 0.9;">📍 V.N Purav Marg, Deonar, Mumbai-400088</p>
-                <p class="section-paragraph mb-4" style="color: white; opacity: 0.9;">📞 +91 9650219912</p>
-                <p class="section-paragraph mb-4" style="color: white; opacity: 0.9;">✉️ Pc@hospital.com</p>
+                <p class="section-paragraph mb-4" style="color: white; opacity: 0.9;">📍 PC Hospital, Main Road, New Delhi, India</p>
+                <p class="section-paragraph mb-4" style="color: white; opacity: 0.9;">📞 +91 90000 00000</p>
+                <p class="section-paragraph mb-4" style="color: white; opacity: 0.9;">✉️ info@pchospital.com</p>
             </div>
         </div>
         <div class="container text-center" style="padding-top: 10px; padding-bottom: 10px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-            <p style="font-size: 14px; color: rgba(255, 255, 255, 0.8);">&copy; 2012 Pc Hospital. All rights reserved.</p>
+            <p style="font-size: 14px; color: rgba(255, 255, 255, 0.8);">&copy; 2026 PC Hospital. All rights reserved.</p>
         </div>
         </div>
     </footer>
