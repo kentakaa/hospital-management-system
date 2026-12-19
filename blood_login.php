@@ -188,25 +188,33 @@ ini_set('display_errors', 1);
         if (isset($_POST['login'])) {
             $email = $_POST['email'];
             $password = $_POST['password'];
-            $sql = "SELECT * FROM users WHERE email='$email' AND password='$password' AND is_active=1";
-            $result = mysqli_query($conn, $sql);
 
-            if (mysqli_num_rows($result) == 1) {
-                $row = mysqli_fetch_assoc($result);
-                $_SESSION['user_id'] = $row['user_id'];
-                $_SESSION['role'] = $row['role'];
+            $stmt = $conn->prepare("SELECT user_id, name, password, role FROM users WHERE email = ? AND is_active = 1");
+            $stmt->bind_param("s", $email);
+            $stmt->execute();
+            $result = $stmt->get_result();
 
-                echo "<div class='success-message'>✅ Login Successful! Redirecting...</div>";
-                if ($row['role'] == 'admin') {
-                    echo "<script>setTimeout(()=>{window.location.href='admin.php';},1500);</script>";
-                } elseif ($row['role'] == 'donor') {
-                    echo "<script>setTimeout(()=>{window.location.href='donor.php';},1500);</script>";
+            if ($result->num_rows === 1) {
+                $row = $result->fetch_assoc();
+                if (password_verify($password, $row['password'])) {
+                    $_SESSION['user_id'] = $row['user_id'];
+                    $_SESSION['role'] = $row['role'];
+
+                    echo "<div class='success-message'>✅ Login Successful! Redirecting...</div>";
+                    if ($row['role'] == 'admin') {
+                        echo "<script>setTimeout(()=>{window.location.href='admin.php';},1500);</script>";
+                    } elseif ($row['role'] == 'donor') {
+                        echo "<script>setTimeout(()=>{window.location.href='donor.php';},1500);</script>";
+                    } else {
+                        echo "<script>setTimeout(()=>{window.location.href='recipient.php';},1500);</script>";
+                    }
                 } else {
-                    echo "<script>setTimeout(()=>{window.location.href='recipient.php';},1500);</script>";
+                    echo "<div class='error-message'>❌ Invalid Email/Password OR Account Deactivated!</div>";
                 }
             } else {
                 echo "<div class='error-message'>❌ Invalid Email/Password OR Account Deactivated!</div>";
             }
+            $stmt->close();
         }
         ?>  
     </div>

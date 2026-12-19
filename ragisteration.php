@@ -212,9 +212,10 @@ ini_set('display_errors', 1);
             if ($password !== $confirm_password) {
                 echo "<div class='error-message'>❌ Passwords do not match!</div>";
             } else {
-                $sql = "INSERT INTO users (name, email, phone, password, role) 
-                        VALUES ('$name','$email','$phone','$password','$role')";
-                if (mysqli_query($conn, $sql)) {
+                $hashed_password = password_hash($password, PASSWORD_DEFAULT);
+                $stmt = $conn->prepare("INSERT INTO users (name, email, phone, password, role) VALUES (?, ?, ?, ?, ?)");
+                $stmt->bind_param("sssss", $name, $email, $phone, $hashed_password, $role);
+                if ($stmt->execute()) {
                     echo "<div class='success-message'>✅ Registration Successful! Redirecting...</div>";
                     echo "<script>
                             setTimeout(function() {
@@ -222,8 +223,9 @@ ini_set('display_errors', 1);
                             }, 1500);
                           </script>";
                 } else {
-                    echo "<div class='error-message'>❌ Error: " . mysqli_error($conn) . "</div>";
+                    echo "<div class='error-message'>❌ Registration failed. Please try again.</div>";
                 }
+                $stmt->close();
             }
         }
         ?>

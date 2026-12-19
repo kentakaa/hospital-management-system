@@ -19,7 +19,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $row = $result->fetch_assoc();
         
         // 2. Verify Password               
-        if (password_verify($password, $row['password'])|| $password === $row['password']) {
+        if (password_verify($password, $row['password'])) {
             // Login Success
             $_SESSION['user_id'] = $row['user_id'];
             $_SESSION['user_name'] = $row['name'];
