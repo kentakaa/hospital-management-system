@@ -2,6 +2,8 @@
 
 A comprehensive web-based application designed to manage hospital operations efficiently. This project focuses on streamlining administrative tasks, managing patient records, and handling billing processes.
 
+Live link: https://hopital-management-system-arshad.gt.tc
+
 ## 🚀 Features
 - **Patient Management:** Register new patients and maintain their medical history.
 - **Doctor Scheduling:** Manage doctor profiles and their availability.
